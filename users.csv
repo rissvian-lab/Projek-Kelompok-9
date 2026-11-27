@@ -1,0 +1,10 @@
+id_users,nama,username,password,nomor_hp,role
+U001,Obozz,admin1,admin123,081234567890,admin
+U002,Petugas Abi,petugas1,petugas123,081234567891,petugas
+U003,Petugas Leo,petugas2,petugas234,087654321997,petugas
+U004,Lea,leabuyy,cust123,081234567892,customer
+U005,Keyla Tautan Rahmah,kalea,backburner,085198893165,customer
+U006,felyta aurellia,fely,123,08123456789,customer
+U007,Nerisha Arviana,risha,1234,085231111691,customer
+U008,AL,algazali,algazali,082244083399,customer
+U009,petugas3,Petugas Lya,petugas345,082323266293,petugas

@@ -1,0 +1,3 @@
+id_reservasi,id_hewan,id_paket,id_kandang,tanggal_masuk,tanggal_keluar,status,total_biaya,status_pembayaran
+R001,H007,P002,K005,2026-11-26,2026-11-28,selesai,100000,lunas
+R002,H009,P002,K007,2026-11-22,2026-11-23,disetujui,50000,belum dibayar

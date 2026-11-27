@@ -1,0 +1,11 @@
+id_hewan,id_pemilik,nama,jenis,ukuran,catatan
+H001,U003,Milo,Kucing Anggora,Kecil,Sehat dan aktif
+H002,U004,Among,Kucing Persia,Sedang,Manja
+H003,U004,Ciko,Anjing Pomeranian,Kecil,Alergi daging ayam
+H004,U006,Oreo,Kucing Domestik,Sedang,Suka dielus
+H005,U007,Latte,Kelinci Rex,Kecil,Makan teratur
+H006,U007,Mimi,Anjing Golden,Besar,Ramah dan lincah
+H007,U005,Merah,ANJING,Besar,kelakuan campuran anjing sm buaya
+H008,U008,ciky,anjing golden retriver,sedang,kutuan
+H009,U008,Popo,Ayam,Besar,bulu rontok
+H010,U008,Ciko,Ayam,sedang,lalal
